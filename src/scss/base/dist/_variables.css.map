@@ -1,0 +1,1 @@
+{"version":3,"names":[],"mappings":"","sources":["_variables.scss"],"sourcesContent":["$color-purple: #8a33fd;\n$color-yellow: #f4b41a;\n$color-text: #3c4242;\n$color-gray: #807d7e;\n$radius: 12px;"],"file":"_variables.css"}

@@ -1,0 +1,10 @@
+mixin product-card(name, category, price, badge, image)
+  article.product-card
+    .product-card__image(style=`background-image: linear-gradient(180deg, rgba(255,255,255,0.15), rgba(12, 12, 24, 0.45)), url("${image}");`)
+      if badge
+        span.product-card__badge= badge
+    .product-card__body
+      p.product-card__category= category
+      h2.product-card__name= name
+      p.product-card__price= price
+      button.product-card__button Add to cart

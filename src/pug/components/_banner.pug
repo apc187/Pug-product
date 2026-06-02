@@ -1,0 +1,7 @@
+mixin banner(title, subtitle, cta, image)
+  section.banner(style=`background-image: linear-gradient(135deg, rgba(21, 20, 43, 0.9), rgba(88, 32, 128, 0.65)), url("${image}");`)
+    .banner__content
+      p.banner__eyebrow Limited release
+      h1.banner__title= title
+      p.banner__subtitle= subtitle
+      a.banner__cta(href="#products")= cta

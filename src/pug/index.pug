@@ -1,0 +1,45 @@
+extends layouts/_main.pug
+
+block content
+  //- Promo Banners Section
+  section.promo-banners
+    article.banner.banner--yellow
+      div.banner__content
+        span.banner__tagline Low Price
+        h2.banner__title High Coziness
+        p.banner__discount UPTO 50% OFF
+        a.banner__link(href="#") Explore Items
+      div.banner__image
+        img(src="images/banner-yellow.jpg" alt="Woman in floral top")
+    
+    article.banner.banner--purple
+      div.banner__content
+        span.banner__tagline Beyoung Presents
+        h2.banner__title Breezy Summer Style
+        p.banner__discount UPTO 50% OFF
+        a.banner__link(href="#") Explore Items
+      div.banner__image
+        img(src="images/banner-purple.jpg" alt="Woman with sunglasses")
+
+  //- New Arrivals Section
+  section.new-arrivals
+    header.section-header
+      h2.section-header__title New Arrival
+    
+    div.slider-container
+      button.slider-arrow.slider-arrow--left(aria-label="Previous") &larr;
+      
+      div.product-grid
+        //- Mixin to keep code DRY (Don't Repeat Yourself)
+        mixin product(imgSrc, title)
+          div.product-card
+            div.product-card__image-wrapper
+              img(src=`images/products/${imgSrc}` alt=title)
+            h3.product-card__title= title
+
+        +product('joggers.jpg', 'Knitted Joggers')
+        +product('full-sleeve.jpg', 'Full Sleeve')
+        +product('tshirt.jpg', 'Active T-Shirts')
+        +product('urban-shirts.jpg', 'Urban Shirts')
+      
+      button.slider-arrow.slider-arrow--right(aria-label="Next") &rarr;

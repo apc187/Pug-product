@@ -1,0 +1,15 @@
+{
+  "name": "ecommerce-v2",
+  "version": "2.0.0",
+  "scripts": {
+    "build:pug": "pug src/pug/index.pug -o dist -P",
+    "build:sass": "sass src/scss/style.scss dist/css/style.css",
+    "build": "npm run build:pug && npm run build:sass",
+    "watch": "concurrently \"pug src/pug/index.pug -o dist -P -w\" \"sass src/scss/style.scss dist/css/style.css -w\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "pug-cli": "^1.0.0-alpha6",
+    "sass": "^1.70.0"
+  }
+}
